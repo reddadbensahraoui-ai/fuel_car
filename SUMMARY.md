@@ -17,7 +17,7 @@ the local source reviewed; it does not establish what is deployed on the live si
 ## 1. Purpose and permanent constraints
 
 FuelLog is a personal fuel-tracking progressive web app, hosted at
-`https://fuel.trekm.com`. It records vehicles and fill-ups, calculates consumption,
+`https://reddadbensahraoui-ai.github.io/fuel_car`. It records vehicles and fill-ups, calculates consumption,
 explores historical purchases and optionally compares public fuel prices.
 
 The settled architecture is a **local-first, static PWA with no build step**.

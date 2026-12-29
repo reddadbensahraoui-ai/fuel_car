@@ -3,7 +3,7 @@
 FuelLog is local-first.
 
 - Vehicle details, fill-ups, notes, preferences, user-defined brand promos and cached station-price responses are stored in the browser's IndexedDB on the user's device.
-- FuelLog has no server database for personal records and does not send those records to `fuel.trekm.com`.
+- FuelLog has no server database for personal records and does not send those records to `reddadbensahraoui-ai.github.io/fuel_car`.
 - There are no analytics, advertising SDKs, trackers, accounts or cookies in the application.
 - Opening Prices can fetch fuel/region catalogues and national reference prices; station searches run on request from Prices or Find in the fill-up form. Cached data is reused when available. What leaves the device per provider:
   - Portugal (DGEG) / Spain (Minetur): with the station proxy enabled, the fuel choice and coordinates rounded to about 100 m are sent via POST to the site's own `api/stations.php` — not in the URL or ordinary URL access logs. The proxy code does not log or persist these coordinates; hosting infrastructure and request-body logging are controlled by the deployment. In direct mode (proxy disabled/unreachable), only the fuel type and, when required, a region/district id are sent to the public API; coordinates stay on the device and are used only for local distance filtering.

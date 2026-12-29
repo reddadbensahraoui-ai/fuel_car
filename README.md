@@ -1,6 +1,6 @@
 # FuelLog
 
-FuelLog is a small, installable, **local-first fuel log Progressive Web App (PWA)** intended for public deployment at `https://fuel.trekm.com/` and publication as an open-source GitHub repository.
+FuelLog is a small, installable, **local-first fuel log Progressive Web App (PWA)** intended for public deployment at `https://reddadbensahraoui-ai.github.io/fuel_car` and publication as an open-source GitHub repository.
 
 The application is designed around a simple rule: **personal vehicle and fill-up data belongs on the user's device, not on the web server**.
 
@@ -138,7 +138,7 @@ The following information is stored in **IndexedDB on the user's browser/device*
 - cached provider fuel types/regions
 - cached provider station searches and reference prices
 
-### Not sent to `fuel.trekm.com`
+### Not sent to `reddadbensahraoui-ai.github.io/fuel_car`
 
 FuelLog does **not** send the user's:
 
@@ -178,7 +178,7 @@ See [PRIVACY.md](PRIVACY.md) for the focused privacy statement.
 ## How the application works
 
 ```text
-                  fuel.trekm.com
+                  reddadbensahraoui-ai.github.io/fuel_car
                         |
                         | static files + optional station proxy
                         v
@@ -214,7 +214,7 @@ FuelLog can also be used directly in a normal browser tab. Installation is optio
 
 ## iPhone 6 / iOS 12.5.7
 
-1. Open `https://fuel.trekm.com/` in **Safari**.
+1. Open `https://reddadbensahraoui-ai.github.io/fuel_car` in **Safari**.
 2. Tap the **Share** button.
 3. Choose **Add to Home Screen**.
 4. Confirm the name and icon.
@@ -1133,12 +1133,12 @@ Because FuelLog deliberately supports a very old Safari engine, code changes sho
 FuelLog is intended to be served from:
 
 ```text
-https://fuel.trekm.com/
+https://reddadbensahraoui-ai.github.io/fuel_car/
 ```
 
 Deployment is simply a static-file upload.
 
-1. Configure the `fuel.trekm.com` subdomain in DreamHost.
+1. Configure the `reddadbensahraoui-ai.github.io/fuel_car` subdomain in DreamHost.
 2. Enable HTTPS, normally using DreamHost's Let's Encrypt support.
 3. Upload application assets, including the vendor directories and their `.htaccess` files; upload `sw.js` last as described in [UPDATES.md](docs/UPDATES.md).
 4. Open the site in a browser.
@@ -1163,7 +1163,7 @@ The optional Apache modules are guarded so the application still works if a modu
 
 Because FuelLog is otherwise static, GitHub Pages can also host it — with `stationProxy: null` in `config.js`, since Pages cannot run the optional PHP proxy.
 
-For the intended deployment, DreamHost can remain the canonical `fuel.trekm.com` site while GitHub serves as the public source repository.
+For the intended deployment, DreamHost can remain the canonical `reddadbensahraoui-ai.github.io/fuel_car` site while GitHub serves as the public source repository.
 
 A future workflow could deploy automatically from GitHub, but automatic deployment is not required by the application itself.
 
@@ -1596,7 +1596,7 @@ Potential enhancements that can remain consistent with the project's architectur
 - a backup-age reminder stored locally
 - optional GitHub-to-DreamHost deployment automation
 
-Any new feature should continue to favour local processing and avoid turning `fuel.trekm.com` into a high-load application backend.
+Any new feature should continue to favour local processing and avoid turning `reddadbensahraoui-ai.github.io/fuel_car` into a high-load application backend.
 
 ---
 

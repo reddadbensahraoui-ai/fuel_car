@@ -6,5 +6,5 @@ window.FUELLOG_CONFIG = Object.freeze({
   // Same-origin radius-search proxy (api/stations.php). Set to null for a purely
   // static deployment such as GitHub Pages; the app then queries DGEG directly
   // from the browser.
-  stationProxy: 'api/stations.php'
+  stationProxy: null'api/stations.php'
 });
